@@ -22,10 +22,10 @@ Institute of Civil Engineering, Water Resources and Coastal Engineering Group \
 BS Civil Engineering June 2017 - *Cum Laude*
 
 ## PROFESSIONAL EXPERIENCE
-**University of Hawai’i at Manoa** \
-Research Assistant (2023-Present) \
+<!-- **University of Hawai’i at Manoa** \
+Research Assistant (2023-Present) \ -->
 **AMH Philippines, Inc.** \
-Coastal Engineer (2017 – 2020)	
+Coastal Design Engineer (2017 – 2020)	
 
 ## AWARDS
 Best in Research Implementation – Water Resources and Coastal Engineering group, University of the Philippines (2017) \

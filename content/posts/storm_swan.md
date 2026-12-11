@@ -1,7 +1,7 @@
 +++
 date = '2025-09-24T16:12:25-10:00'
 draft = false
-title = 'Modeling wave generation and propagation due to strong winds under tropical cyclones'
+title = 'Modeling wave generation and propagation under tropical cyclones'
 tags = ["typhoon", "storm", "wave modeling", "air-sea interaction", "drag"]
 +++
 
@@ -22,3 +22,5 @@ Wave generation due to wind is parameterized with a linear relationship, contino
 <!-- Simulation results show that most of the available models in SWAN are adequate in reflecting typhoon wave heights, showing very good agreement without the need for additional fitting.  -->
 
 <!-- make a new post on this years experiment ! --!>
+
+This work is part of summer work as a guest student in Hyodae Seo's lab at the Oceanography department (Physical Oceanography) at the University of Hawaii at Manoa. 

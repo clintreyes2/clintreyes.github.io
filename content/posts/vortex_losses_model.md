@@ -1,30 +1,33 @@
 +++
 date = '2025-09-24T16:12:25-10:00'
 draft = false
-title = 'Modeling vortex shedding in linear solvers'
+title = 'Modeling energy dissipation in linear potential flow theory'
 tags = ["linear theory", "energy dissipation", "modeling", "OWC"]
 +++
 
 ![vortex](/images/vortex/lin2025_fig5.png)\
 <small>Vorticity at the front chamber edge of an OWC (Taken from Figure 5 of [Lin et. al., (2025)](https://pubs.aip.org/aip/pof/article-abstract/37/6/065173/3350964/Experimental-investigation-of-vortex-induced-flow?redirectedFrom=fulltext)).</small>
 
-Modeling ocean structures like wave energy converters and coastal structures typically use models based on potential flow theory to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models.  
-However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices results to overprediction in estimated power efficiency obtained from the linear model. 
+Modeling of ocean structures such as wave energy converters and coastal structures typically make use of potential flow based models to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models able to cover a wide range of wave conditions in a short amount of time.  
+However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices, which results to an overprediction in the estimated power efficiency obtained from the linear model. 
 
-For Oscillating water column (OWC) wave energy converters, viscous dissipation is typically dominant at the chamber edges. 
-In this study, we would like to consider such dissipation in the potential flow framework. 
-Previous work have focused on either empirically correcting to include viscous dissipation or artificially include the dissipation as viscous damping on the free surface boundary condition.
-Both provide a simple fix, however do not give us coefficients that would have physical meaning. 
+For an oscillating water column (OWC) wave energy converter, viscous dissipation is dominant at the chamber edges, wherein vortices are shed. 
+In this study, we consider the energy dissipation to shed vortices in the potential flow framework. 
+Previous work have focused on an empirical viscous correction at the free-surface boundary condition to account for such losses. 
+However, such methods remove the physical meaning of the coefficients associated with the energy dissipation. 
+<!-- Previous work have focused on either empirically correcting to include viscous dissipation or artificially include the dissipation as viscous damping on the free surface boundary condition. -->
+<!-- Both provide a simple fix, however do not give us coefficients that would have physical meaning.  -->
 
-In this work, we propose attaching a perforated region at submerged chamber edges of the OWC, to account for vortex-induced viscous losses. 
-We first perform this for two plates separated by a given distance. 
-Attaching a perforated region would allow for the dissipation of energy using two main parameters (1) the perforated region size, and (2) the damping coefficient. 
+Knowing where the vortices are shed is important as this allows us to perform a parameterization at the location of vortex shedding i.e. at the plate edges. 
+In this work we implement a so-called "perforated region" at the submerged chamber edges of the OWC to account for vortex-induced energy losses. 
+We first implement this for two surface piercing plates separated by a finite distance. After such, we consider the addition of an OWC in the region between the two plates.  
+Attaching a perforated region would allow for the dissipation of energy using two main parameters (1) a perforated region size or length which represents the vortex size or length, and (2) a damping coefficient, which represents the magnitude of the vorticity. 
 Our recent [paper](https://www.mdpi.com/2073-4441/18/5/608) successfully models this and shows that a constant dissipation parameter can be obtained from a wide range of perforated region sizes.
 
 ![vortex2](/images/vortex/reyes2026_fig1.png)\
 <small>Modeling energy dissipation with a short perforated region attached to the plate edges (Taken from Figure 1 of [Reyes and Huang, (2026)](https://www.mdpi.com/2073-4441/18/5/608)).</small>
 
-We are currently extending the theory to consider the OWC, and will come up shortly in a follow up paper. Stay tuned!
+The next step is to extend the theory to consider the OWC, and will come up shortly in a follow up paper. Stay tuned!
 
 <!-- By using this model, engineers are able to consider energy losses due to vortex shedding in the design optimization stage, which will save time and money in the final design stages, where time consuming CFD simulations are performed.  -->
 

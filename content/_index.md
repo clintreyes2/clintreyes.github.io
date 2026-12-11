@@ -12,7 +12,14 @@ I'm Clint Reyes, a PhD candidate in the Department of Ocean and Resources Engine
 
 You can find more about me and my research on this page.  
 
-My primary research interests include: marine renewable energy, nearshore processes, coastal engineering, sediment transport, coral reefs, fluid mechanics, tropical cyclone modeling, air-sea interaction.
+My research interests include: 
+
+- Marine renewable energy, 
+- Coastal engineering: nearshore processes, sediment transport, coral reef hydrodynamics, 
+- Fundamental fluid mechanics, 
+- Tropical cyclone modeling, 
+- Air-sea interaction, and 
+- Wave breaking. 
 </div>
 
 <!-- ![Image Description](me_photo.png) -->

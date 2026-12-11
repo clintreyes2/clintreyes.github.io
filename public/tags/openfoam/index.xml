@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>OpenFoam on Clint C. M. Reyes</title>
+    <link>http://localhost:1313/tags/openfoam/</link>
+    <description>Recent content in OpenFoam on Clint C. M. Reyes</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Thu, 10 Dec 2026 14:37:25 -1000</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/openfoam/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Wave induced energy dissipation of surface-piercing plates</title>
+      <link>http://localhost:1313/posts/cfd_plate_edges/</link>
+      <pubDate>Thu, 10 Dec 2026 14:37:25 -1000</pubDate>
+      <guid>http://localhost:1313/posts/cfd_plate_edges/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

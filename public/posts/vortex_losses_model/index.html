@@ -4,12 +4,12 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
     
-    <title>Modeling vortex shedding in linear solvers | Clint C. M. Reyes</title>
+    <title>Modeling energy dissipation in linear potential flow theory | Clint C. M. Reyes</title>
     <meta name="viewport" content="width=device-width,minimum-scale=1">
     <meta name="description" content="
 Vorticity at the front chamber edge of an OWC (Taken from Figure 5 of Lin et. al., (2025)).
-Modeling ocean structures like wave energy converters and coastal structures typically use models based on potential flow theory to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models.
-However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices results to overprediction in estimated power efficiency obtained from the linear model.">
+Modeling of ocean structures such as wave energy converters and coastal structures typically make use of potential flow based models to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models able to cover a wide range of wave conditions in a short amount of time.
+However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices, which results to an overprediction in the estimated power efficiency obtained from the linear model.">
     <meta name="generator" content="Hugo 0.148.1">
     
     
@@ -40,10 +40,10 @@ However, such models typically neglect viscous damping of energy e.g. energy dis
 
     <meta property="og:url" content="http://localhost:1313/posts/vortex_losses_model/">
   <meta property="og:site_name" content="Clint C. M. Reyes">
-  <meta property="og:title" content="Modeling vortex shedding in linear solvers">
+  <meta property="og:title" content="Modeling energy dissipation in linear potential flow theory">
   <meta property="og:description" content="Vorticity at the front chamber edge of an OWC (Taken from Figure 5 of Lin et. al., (2025)).
-Modeling ocean structures like wave energy converters and coastal structures typically use models based on potential flow theory to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models.
-However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices results to overprediction in estimated power efficiency obtained from the linear model.">
+Modeling of ocean structures such as wave energy converters and coastal structures typically make use of potential flow based models to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models able to cover a wide range of wave conditions in a short amount of time.
+However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices, which results to an overprediction in the estimated power efficiency obtained from the linear model.">
   <meta property="og:locale" content="en_us">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
@@ -54,19 +54,19 @@ However, such models typically neglect viscous damping of energy e.g. energy dis
     <meta property="article:tag" content="Modeling">
     <meta property="article:tag" content="OWC">
 
-  <meta itemprop="name" content="Modeling vortex shedding in linear solvers">
+  <meta itemprop="name" content="Modeling energy dissipation in linear potential flow theory">
   <meta itemprop="description" content="Vorticity at the front chamber edge of an OWC (Taken from Figure 5 of Lin et. al., (2025)).
-Modeling ocean structures like wave energy converters and coastal structures typically use models based on potential flow theory to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models.
-However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices results to overprediction in estimated power efficiency obtained from the linear model.">
+Modeling of ocean structures such as wave energy converters and coastal structures typically make use of potential flow based models to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models able to cover a wide range of wave conditions in a short amount of time.
+However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices, which results to an overprediction in the estimated power efficiency obtained from the linear model.">
   <meta itemprop="datePublished" content="2025-09-24T16:12:25-10:00">
   <meta itemprop="dateModified" content="2025-09-24T16:12:25-10:00">
-  <meta itemprop="wordCount" content="295">
+  <meta itemprop="wordCount" content="376">
   <meta itemprop="keywords" content="Linear Theory,Energy Dissipation,Modeling,OWC">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Modeling vortex shedding in linear solvers">
+  <meta name="twitter:title" content="Modeling energy dissipation in linear potential flow theory">
   <meta name="twitter:description" content="Vorticity at the front chamber edge of an OWC (Taken from Figure 5 of Lin et. al., (2025)).
-Modeling ocean structures like wave energy converters and coastal structures typically use models based on potential flow theory to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models.
-However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices results to overprediction in estimated power efficiency obtained from the linear model.">
+Modeling of ocean structures such as wave energy converters and coastal structures typically make use of potential flow based models to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models able to cover a wide range of wave conditions in a short amount of time.
+However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices, which results to an overprediction in the estimated power efficiency obtained from the linear model.">
 
 	
   </head><body class="ma0 avenir bg-near-white development">
@@ -109,7 +109,7 @@ However, such models typically neglect viscous damping of energy e.g. energy dis
           
         Posts
       </aside><div id="sharing" class="mt3 ananke-socials"></div>
-<h1 class="f1 athelas mt3 mb1">Modeling vortex shedding in linear solvers</h1>
+<h1 class="f1 athelas mt3 mb1">Modeling energy dissipation in linear potential flow theory</h1>
       
       
       
@@ -121,19 +121,22 @@ However, such models typically neglect viscous damping of energy e.g. energy dis
     </header>
     <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-two-thirds-l"><p><img src="/images/vortex/lin2025_fig5.png" alt="vortex"><br>
 <small>Vorticity at the front chamber edge of an OWC (Taken from Figure 5 of <a href="https://pubs.aip.org/aip/pof/article-abstract/37/6/065173/3350964/Experimental-investigation-of-vortex-induced-flow?redirectedFrom=fulltext">Lin et. al., (2025)</a>).</small></p>
-<p>Modeling ocean structures like wave energy converters and coastal structures typically use models based on potential flow theory to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models.<br>
-However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices results to overprediction in estimated power efficiency obtained from the linear model.</p>
-<p>For Oscillating water column (OWC) wave energy converters, viscous dissipation is typically dominant at the chamber edges.
-In this study, we would like to consider such dissipation in the potential flow framework.
-Previous work have focused on either empirically correcting to include viscous dissipation or artificially include the dissipation as viscous damping on the free surface boundary condition.
-Both provide a simple fix, however do not give us coefficients that would have physical meaning.</p>
-<p>In this work, we propose attaching a perforated region at submerged chamber edges of the OWC, to account for vortex-induced viscous losses.
-We first perform this for two plates separated by a given distance.
-Attaching a perforated region would allow for the dissipation of energy using two main parameters (1) the perforated region size, and (2) the damping coefficient.
+<p>Modeling of ocean structures such as wave energy converters and coastal structures typically make use of potential flow based models to provide guided decision making for the design of such structures and devices. This is due to the fast computational time of such models able to cover a wide range of wave conditions in a short amount of time.<br>
+However, such models typically neglect viscous damping of energy e.g. energy dissipation due to vortex shedding and hence for wave energy devices, which results to an overprediction in the estimated power efficiency obtained from the linear model.</p>
+<p>For an oscillating water column (OWC) wave energy converter, viscous dissipation is dominant at the chamber edges, wherein vortices are shed.
+In this study, we consider the energy dissipation to shed vortices in the potential flow framework.
+Previous work have focused on an empirical viscous correction at the free-surface boundary condition to account for such losses.
+However, such methods remove the physical meaning of the coefficients associated with the energy dissipation.</p>
+<!-- Previous work have focused on either empirically correcting to include viscous dissipation or artificially include the dissipation as viscous damping on the free surface boundary condition. -->
+<!-- Both provide a simple fix, however do not give us coefficients that would have physical meaning.  -->
+<p>Knowing where the vortices are shed is important as this allows us to perform a parameterization at the location of vortex shedding i.e. at the plate edges.
+In this work we implement a so-called &ldquo;perforated region&rdquo; at the submerged chamber edges of the OWC to account for vortex-induced energy losses.
+We first implement this for two surface piercing plates separated by a finite distance. After such, we consider the addition of an OWC in the region between the two plates.<br>
+Attaching a perforated region would allow for the dissipation of energy using two main parameters (1) a perforated region size or length which represents the vortex size or length, and (2) a damping coefficient, which represents the magnitude of the vorticity.
 Our recent <a href="https://www.mdpi.com/2073-4441/18/5/608">paper</a> successfully models this and shows that a constant dissipation parameter can be obtained from a wide range of perforated region sizes.</p>
 <p><img src="/images/vortex/reyes2026_fig1.png" alt="vortex2"><br>
 <small>Modeling energy dissipation with a short perforated region attached to the plate edges (Taken from Figure 1 of <a href="https://www.mdpi.com/2073-4441/18/5/608">Reyes and Huang, (2026)</a>).</small></p>
-<p>We are currently extending the theory to consider the OWC, and will come up shortly in a follow up paper. Stay tuned!</p>
+<p>The next step is to extend the theory to consider the OWC, and will come up shortly in a follow up paper. Stay tuned!</p>
 <!-- By using this model, engineers are able to consider energy losses due to vortex shedding in the design optimization stage, which will save time and money in the final design stages, where time consuming CFD simulations are performed.  -->
 <!-- complete modeling framework in order to account for vortex induced losses in linear solvers. 
 We perform the approach for a simple case of a single submerged vertical plate and extend this for the case of two vertical plates. 

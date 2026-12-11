@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>Wave induced energy dissipation of surface-piercing plates | Clint C. M. Reyes</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="description" content="In the previous study we highlighted the importance of energy dissipation at the chamber edges of an oscillating water column (OWC). Furthermore, we developed a model that can be implemented in commercially available potential flow based models such as the boundary element method (BEM).
+However, such a model does not give physical meaning to the empirical coefficients relating to vortex induced dissipation.
+In this present work, we examine in detail the shed vortices at the submerged plate edges subjected to wave forcining, and develop a relationship between vortex induced circulation and its corresponding energy dissipation.
+This study looks into various wavelengths and wave amplitudes, which should cover the influece of scale or the Reynolds number, which is valuable in the applied sense wherein scaling from laboratory to full scale is typically done.">
+    <meta name="generator" content="Hugo 0.148.1">
+    
+    
+    
+      <meta name="robots" content="noindex, nofollow">
+    
+    
+
+    
+<link rel="stylesheet" href="/ananke/css/main.min.css" >
+
+
+
+
+    
+
+
+    
+      
+
+    
+
+    
+
+    
+      <link rel="canonical" href="http://localhost:1313/posts/cfd_plate_edges/">
+    
+
+    <meta property="og:url" content="http://localhost:1313/posts/cfd_plate_edges/">
+  <meta property="og:site_name" content="Clint C. M. Reyes">
+  <meta property="og:title" content="Wave induced energy dissipation of surface-piercing plates">
+  <meta property="og:description" content="In the previous study we highlighted the importance of energy dissipation at the chamber edges of an oscillating water column (OWC). Furthermore, we developed a model that can be implemented in commercially available potential flow based models such as the boundary element method (BEM). However, such a model does not give physical meaning to the empirical coefficients relating to vortex induced dissipation.
+In this present work, we examine in detail the shed vortices at the submerged plate edges subjected to wave forcining, and develop a relationship between vortex induced circulation and its corresponding energy dissipation. This study looks into various wavelengths and wave amplitudes, which should cover the influece of scale or the Reynolds number, which is valuable in the applied sense wherein scaling from laboratory to full scale is typically done.">
+  <meta property="og:locale" content="en_us">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-12-10T14:37:25-10:00">
+    <meta property="article:modified_time" content="2026-12-10T14:37:25-10:00">
+    <meta property="article:tag" content="CFD">
+    <meta property="article:tag" content="Energy Dissipation">
+    <meta property="article:tag" content="Modeling">
+    <meta property="article:tag" content="OpenFoam">
+
+  <meta itemprop="name" content="Wave induced energy dissipation of surface-piercing plates">
+  <meta itemprop="description" content="In the previous study we highlighted the importance of energy dissipation at the chamber edges of an oscillating water column (OWC). Furthermore, we developed a model that can be implemented in commercially available potential flow based models such as the boundary element method (BEM). However, such a model does not give physical meaning to the empirical coefficients relating to vortex induced dissipation.
+In this present work, we examine in detail the shed vortices at the submerged plate edges subjected to wave forcining, and develop a relationship between vortex induced circulation and its corresponding energy dissipation. This study looks into various wavelengths and wave amplitudes, which should cover the influece of scale or the Reynolds number, which is valuable in the applied sense wherein scaling from laboratory to full scale is typically done.">
+  <meta itemprop="datePublished" content="2026-12-10T14:37:25-10:00">
+  <meta itemprop="dateModified" content="2026-12-10T14:37:25-10:00">
+  <meta itemprop="wordCount" content="132">
+  <meta itemprop="keywords" content="CFD,Energy Dissipation,Modeling,OpenFoam">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Wave induced energy dissipation of surface-piercing plates">
+  <meta name="twitter:description" content="In the previous study we highlighted the importance of energy dissipation at the chamber edges of an oscillating water column (OWC). Furthermore, we developed a model that can be implemented in commercially available potential flow based models such as the boundary element method (BEM). However, such a model does not give physical meaning to the empirical coefficients relating to vortex induced dissipation.
+In this present work, we examine in detail the shed vortices at the submerged plate edges subjected to wave forcining, and develop a relationship between vortex induced circulation and its corresponding energy dissipation. This study looks into various wavelengths and wave amplitudes, which should cover the influece of scale or the Reynolds number, which is valuable in the applied sense wherein scaling from laboratory to full scale is typically done.">
+
+	
+  </head><body class="ma0 avenir bg-near-white development">
+
+    
+   
+  
+
+  <header>
+    <div class="bg-black">
+      <nav class="pv3 ph3 ph4-ns" role="navigation">
+  <div class="flex-l center items-center justify-between">
+    <a href="/" class="f3 fw2 hover-white white-90 dib no-underline">
+      
+        Clint C. M. Reyes
+      
+    </a>
+    <div class="flex-l items-center">
+      
+
+      
+      <div class="ananke-socials"></div>
+
+    </div>
+  </div>
+</nav>
+
+    </div>
+  </header>
+
+
+
+    <main class="pb7" role="main">
+      
+  
+  
+  <article class="flex-l mw8 center ph3 flex-wrap justify-between">
+    <header class="mt4 w-100">
+      <aside class="instapaper_ignoref b helvetica tracked ttu">
+          
+        Posts
+      </aside><div id="sharing" class="mt3 ananke-socials"></div>
+<h1 class="f1 athelas mt3 mb1">Wave induced energy dissipation of surface-piercing plates</h1>
+      
+      
+      
+      <time class="f6 mv4 dib tracked" datetime="2026-12-10T14:37:25-10:00">December 10, 2026</time>
+      
+
+      
+      
+    </header>
+    <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-two-thirds-l"><p>In the <a href="/posts/vortex_losses_model/">previous study</a> we highlighted the importance of energy dissipation at the chamber edges of an oscillating water column (OWC). Furthermore, we developed a model that can be implemented in commercially available potential flow based models such as the boundary element method (BEM).
+However, such a model does not give physical meaning to the empirical coefficients relating to vortex induced dissipation.</p>
+<p>In this present work, we examine in detail the shed vortices at the submerged plate edges subjected to wave forcining, and develop a relationship between vortex induced circulation and its corresponding energy dissipation.
+This study looks into various wavelengths and wave amplitudes, which should cover the influece of scale or the Reynolds number, which is valuable in the applied sense wherein scaling from laboratory to full scale is typically done.</p>
+<ul class="pa0">
+  
+   <li class="list di">
+     <a href="/tags/cfd/" class="link f5 grow br-pill ba ph3 pv2 mb2 dib black sans-serif no-underline">CFD</a>
+   </li>
+  
+   <li class="list di">
+     <a href="/tags/energy-dissipation/" class="link f5 grow br-pill ba ph3 pv2 mb2 dib black sans-serif no-underline">Energy Dissipation</a>
+   </li>
+  
+   <li class="list di">
+     <a href="/tags/modeling/" class="link f5 grow br-pill ba ph3 pv2 mb2 dib black sans-serif no-underline">Modeling</a>
+   </li>
+  
+   <li class="list di">
+     <a href="/tags/openfoam/" class="link f5 grow br-pill ba ph3 pv2 mb2 dib black sans-serif no-underline">OpenFoam</a>
+   </li>
+  
+</ul>
+<div class="mt6 instapaper_ignoref">
+      
+      
+      </div>
+    </div>
+
+    <aside class="w-30-l mt6-l">
+
+
+
+
+  <div class="bg-light-gray pa3 nested-list-reset nested-copy-line-height nested-links">
+    <p class="f5 b mb3">Related</p>
+    <ul class="pa0 list">
+	   
+	     <li  class="mb2">
+          <a href="/posts/owc_theory/">Analytical modeling of a wave energy extracting breakwater</a>
+        </li>
+	    
+	     <li  class="mb2">
+          <a href="/posts/vortex_losses_model/">Modeling energy dissipation in linear potential flow theory</a>
+        </li>
+	    
+    </ul>
+</div>
+
+</aside>
+
+  </article>
+
+    </main>
+    <footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between">
+  <a class="f4 fw4 hover-white white-70 dn dib-ns pv2 ph3 no-underline" href="http://localhost:1313/" >
+    &copy;  Clint C. M. Reyes 2026 
+  </a>
+    <div><div class="ananke-socials"></div>
+</div>
+  </div>
+</footer>
+
+  </body>
+</html>
