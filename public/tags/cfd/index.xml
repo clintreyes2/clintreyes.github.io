@@ -13,7 +13,7 @@
       <link>http://localhost:1313/posts/cfd_plate_edges/</link>
       <pubDate>Thu, 10 Dec 2026 14:37:25 -1000</pubDate>
       <guid>http://localhost:1313/posts/cfd_plate_edges/</guid>
-      <description></description>
+      <description>&lt;p&gt;In the &lt;a href=&#34;http://localhost:1313/posts/vortex_losses_model/&#34;&gt;previous study&lt;/a&gt; we highlighted the importance of energy dissipation at the chamber edges of an oscillating water column (OWC). Furthermore, we developed a model that can be implemented in commercially available potential flow based models such as the boundary element method (BEM).&#xA;However, such a model does not give physical meaning to the empirical coefficients relating to vortex induced dissipation.&lt;/p&gt;&#xA;&lt;p&gt;In this present work, we examine in detail the shed vortices at the submerged plate edges subjected to wave forcing, and develop a relationship between vortex induced circulation and its corresponding energy dissipation.&#xA;This study looks into various wavelengths and wave amplitudes, which should cover the influece of scale or the Reynolds number, which is valuable in the applied sense wherein scaling from laboratory to full scale is typically done.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
